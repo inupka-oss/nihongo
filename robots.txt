@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://inupka-oss.github.io/nihongo/sitemap.xml

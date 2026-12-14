@@ -1,0 +1,28 @@
+JMdict data © Electronic Dictionary Research and Development Group (EDRDG).
+Data license: Creative Commons Attribution-ShareAlike 4.0 International.
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Source distribution: scriptin/jmdict-simplified, Russian release 3.6.2+20261208010459.
+https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459
+
+Changes: retained Japanese spellings, readings and Russian glosses, deduplicated glosses,
+and sorted common entries first. Sense restrictions and semantic tags are omitted
+from this compact lookup index. The derived dataset is distributed under CC BY-SA 4.0.
+
+OpenJLPT 0.3.0 by OpenJLPT contributors (https://github.com/evanclan/OpenJLPT).
+See /data/OPENJLPT.txt for all sources and credits, including JMdict and KANJIDIC2.
+The adapted dataset, Russian grammar descriptions, abridged fields and translation
+hints are shared under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Machine-assisted hints use OPUS-MT en-ru (Helsinki-NLP). Hints require human review.
+https://huggingface.co/Helsinki-NLP/opus-mt-en-ru
+
+Stroke data from KanjiVG © Ulrich Apel and contributors, https://kanjivg.tagaini.net/
+Only ordered path coordinates retained, IDs and grouping omitted. strokes.json remains
+under Creative Commons Attribution-ShareAlike 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Japanese speech synthesized locally using pyopenjtalk-plus / Open JTalk, HTS voice
+Mei (Normal), MMDAgent Example, Nagoya Institute of Technology.
+https://github.com/tsukumijima/pyopenjtalk-plus
+https://creativecommons.org/licenses/by/3.0/
+Manrope and Noto Sans JP, SIL Open Font License 1.1. Lucide icons, ISC license.
